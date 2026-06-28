@@ -1,0 +1,20 @@
+{
+  "name": "phi-group-erp",
+  "version": "1.0.0",
+  "description": "PHI Group ERP — Finance Management System",
+  "main": "electron/main.js",
+  "author": {
+    "name": "PHI Group Holdings Ltd",
+    "email": "finance@phigroup.com"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "electron": "electron .",
+    "build": "node build-app.js",
+    "make-icons": "node electron/make-icons.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
